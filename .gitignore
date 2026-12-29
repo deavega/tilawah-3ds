@@ -1,0 +1,6 @@
+/build/
+*.3dsx
+/Tilawah.cia
+__pycache__/
+unduhan_murotal/
+.DS_Store
