@@ -8,7 +8,7 @@ Pembaca Al-Qur'an luring untuk **Nintendo 3DS, 3DS XL, 2DS, dan seri New**. Mush
 
 ![Tampilan](docs/tampilan.png)
 
-> Versi ini sudah diuji di emulator Azahar, belum di konsol asli. Ada masalah? Laporkan lewat [issue](https://github.com/deavega/tilawah-3ds/issues) dengan menyebut model konsol.
+> Ada masalah? Laporkan lewat [issue](https://github.com/deavega/tilawah-3ds/issues) dengan menyebut model konsol.
 
 Versi lain: [PSP dan PS Vita](https://github.com/deavega/tilawah) · [Nintendo DS](https://github.com/deavega/tilawah-ds)
 
