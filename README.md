@@ -4,6 +4,8 @@
 
 Pembaca Al-Qur'an luring untuk **Nintendo 3DS, 3DS XL, 2DS, dan seri New**. Mushaf di layar atas, terjemahan Kemenag di layar sentuh.
 
+<p align="center"><img src="docs/mock.png" width="460" alt="Tilawah di Nintendo 3DS"></p>
+
 ![Tampilan](docs/tampilan.png)
 
 > Versi ini sudah diuji di emulator Azahar, belum di konsol asli. Ada masalah? Laporkan lewat [issue](https://github.com/deavega/tilawah-3ds/issues) dengan menyebut model konsol.
