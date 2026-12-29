@@ -26,8 +26,8 @@ Versi lain: [PSP dan PS Vita](https://github.com/deavega/tilawah) · [Nintendo D
 
 | Berkas | Isi | Ukuran |
 |---|---|---|
-| [Tilawah.cia](https://github.com/deavega/tilawah-3ds/raw/main/rilis/Tilawah.cia) | dipasang lewat FBI, muncul di menu utama | 9 MB |
-| [Tilawah-3DS.zip](https://github.com/deavega/tilawah-3ds/raw/main/rilis/Tilawah-3DS.zip) | `.cia` dan `.3dsx` (Homebrew Launcher) | 8 MB |
+| [Tilawah.cia](https://github.com/deavega/tilawah-3ds/releases/latest/download/Tilawah.cia) | dipasang lewat FBI, muncul di menu utama | 9 MB |
+| [Tilawah-3DS.zip](https://github.com/deavega/tilawah-3ds/releases/latest/download/Tilawah-3DS.zip) | `.cia` dan `.3dsx` (Homebrew Launcher) | 8 MB |
 | [murotal-juz30.zip](https://github.com/deavega/tilawah/releases/download/v1.2/murotal-juz30.zip) | suara Al-Fatihah + Juz 30 (opsional) | 42 MB |
 | [murotal-30juz.zip](https://github.com/deavega/tilawah/releases/download/v1.2/murotal-30juz.zip) | suara lengkap 114 surah (opsional) | 1,2 GB |
 
