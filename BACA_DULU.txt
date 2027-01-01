@@ -1,4 +1,4 @@
-TILAWAH 1.4 - Al-Qur'an dan terjemahan Kemenag untuk Nintendo 3DS
+TILAWAH 1.5 - Al-Qur'an dan terjemahan Kemenag untuk Nintendo 3DS
 
 COCOK UNTUK
   3DS, 3DS XL, 2DS, New 3DS, New 3DS XL, New 2DS XL dengan custom firmware (Luma3DS).
@@ -26,6 +26,10 @@ SAAT MEMBACA
   START            pengaturan
   Layar bawah      semua tombol bisa disentuh; geser untuk menggulir
 
+BELAJAR TAJWID
+  X atau sentuh "Dengar"  suara contoh (Al-Husary), tanpa perlu paket murotal
+  Kiri / Kanan            contoh lain
+
 CARI
   "yasin", "2:255", "baqarah 255", "juz 30", "sabar", "orang tua"
   Tekan ikon kaca pembesar atau START untuk mencari di seluruh terjemahan.
@@ -40,5 +44,6 @@ SUMBER
   Huruf Arab: LPMQ Isep Misbah (c) LPMQ. Huruf Latin: Inter (OFL)
   Murotal: everyayah.com. Pemutar MP3: minimp3 (CC0)
   Tajwid dibandingkan dengan cpfair/quran-tajweed (CC BY 4.0)
+  Waktu tiap kata untuk suara contoh: cpfair/quran-align (CC BY 4.0)
   Dibuat dengan libctru (devkitPro).
   Bukan produk resmi Kemenag dan belum ditashih LPMQ.

@@ -13,7 +13,7 @@ build/%.o: src/%.c $(wildcard src/*.h) ; @mkdir -p build; $(CC) $(CFLAGS) -c $< 
 build/Tilawah.elf: $(OBJ) ; $(CC) -specs=3dsx.specs -g $(ARCH) $^ -L$(CTRULIB)/lib -lctru -lm -o $@
 build/icon.smdh: meta/icon.png ; bannertool makesmdh -s "Tilawah" -l "Tilawah: Al-Qur'an dan terjemahan Kemenag" -p "deavega" -i $< -o $@ -r regionfree
 build/banner.bnr: meta/banner.png meta/hening.wav ; bannertool makebanner -i meta/banner.png -a meta/hening.wav -o $@
-Tilawah.3dsx: build/Tilawah.elf build/icon.smdh romfs/quran.dat ; 3dsxtool $< $@ --smdh=build/icon.smdh --romfs=romfs
-Tilawah.cia: build/Tilawah.elf build/icon.smdh build/banner.bnr meta/app.rsf romfs/quran.dat ; makerom -f cia -o $@ -elf $< -rsf meta/app.rsf -icon build/icon.smdh -banner build/banner.bnr -exefslogo -target t
+Tilawah.3dsx: build/Tilawah.elf build/icon.smdh romfs/quran.dat romfs/contoh.mur ; 3dsxtool $< $@ --smdh=build/icon.smdh --romfs=romfs
+Tilawah.cia: build/Tilawah.elf build/icon.smdh build/banner.bnr meta/app.rsf romfs/quran.dat romfs/contoh.mur ; makerom -f cia -o $@ -elf $< -rsf meta/app.rsf -icon build/icon.smdh -banner build/banner.bnr -exefslogo -target t
 clean: ; rm -rf build Tilawah.3dsx Tilawah.cia
 .PHONY: all clean

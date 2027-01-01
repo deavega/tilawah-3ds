@@ -36,7 +36,7 @@ void plat_busy(const char *s) { (void)s; }
 static ndspWaveBuf wb[NB]; static s16 *pcmbuf, pcm[SPF]; static int sound, wr, queued, asur = -1, playing, paused, more, hz; static FILE *af; static u32 aoff[290], a0, a1, apos, dsmp, done; static u8 ibuf[4096]; static int inpos, infill; static mp3dec_t dec;
 const char *aud_why(void) { return sound ? "Murotal surah ini belum disalin" : "Butuh DSP firmware (BACA_DULU)"; }
 int aud_open(int s, int n) {
-    if (!sound) return 0; if (af && asur == s) return 1; if (af) fclose(af); af = 0; char b[64]; snprintf(b, sizeof b, DIR3 "murotal/%03d.mur", s + 1); FILE *f = fopen(b, "rb"); if (!f) return 0;
+    if (!sound) return 0; if (af && asur == s) return 1; if (af) fclose(af); af = 0; char b[64]; if (s < 0) strcpy(b, "romfs:/contoh.mur"); else snprintf(b, sizeof b, DIR3 "murotal/%03d.mur", s + 1);      /* -1: suara contoh tajwid */ FILE *f = fopen(b, "rb"); if (!f) return 0;
     u32 h[2]; size_t z = n + 2; if (fread(h, 4, 2, f) != 2 || memcmp(h, "MUR1", 4) || h[1] != (u32)n || fread(aoff, 4, z, f) != z || fseek(f, 0, SEEK_END) || ftell(f) != (long)aoff[n + 1]) { fclose(f); return 0; } af = f; asur = s; return 1;
 }
 static void reap(void) { while (queued) { ndspWaveBuf *w = &wb[(wr - queued + NB) % NB]; if (w->status != NDSP_WBUF_DONE) break; done += w->nsamples; w->status = NDSP_WBUF_FREE; queued--; } }

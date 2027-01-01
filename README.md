@@ -17,7 +17,7 @@ Versi lain: [PSP dan PS Vita](https://github.com/deavega/tilawah) · [Nintendo D
 - Teks Mushaf Standar Indonesia dengan huruf LPMQ Isep Misbah, mengalir seperti mushaf
 - Terjemahan Kemenag Edisi Penyempurnaan 2019, catatan kaki, dan transliterasi
 - Tajwid berwarna; tiap ayat bisa dibuka hukum bacaannya beserta alasannya
-- 35 materi tajwid dan tanda waqaf dengan contoh ayat
+- 35 materi tajwid dan tanda waqaf dengan contoh ayat; 151 contoh bisa didengar langsung di kata yang dimaksud, tanpa perlu paket murotal (X)
 - Cari `yasin`, `2:255`, `baqarah 255`, `juz 30`, atau kata terjemahan
 - Posisi baca tersimpan otomatis, penanda, 4 tema, 3 ukuran huruf
 - Murotal Syekh Mahmud Khalil Al-Husary per ayat, dengan pengulangan untuk hafalan
@@ -98,6 +98,7 @@ make
 | Huruf Arab | LPMQ Isep Misbah, © Lajnah Pentashihan Mushaf Al-Qur'an, Kementerian Agama RI |
 | Huruf Latin | [Inter](https://github.com/rsms/inter) oleh Rasmus Andersson (SIL OFL 1.1) |
 | Data pembanding tajwid | [cpfair/quran-tajweed](https://github.com/cpfair/quran-tajweed) (CC BY 4.0) |
+| Waktu tiap kata untuk suara contoh tajwid | [cpfair/quran-align](https://github.com/cpfair/quran-align) (CC BY 4.0); potongan suara dari murotal Al-Husary, everyayah.com |
 | Pemutar MP3 | [minimp3](https://github.com/lieff/minimp3) oleh lieff (CC0) |
 | SDK | [libctru](https://github.com/devkitPro/libctru) dan alat devkitPro; [makerom](https://github.com/3DSGuy/Project_CTR); [bannertool](https://github.com/carstene1ns/3ds-bannertool) |
 
